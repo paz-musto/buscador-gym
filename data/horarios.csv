@@ -1,0 +1,163 @@
+sede,hora,clase,dias
+SA,07:15,HIIT,Lun Mié Vie
+SA,08:00,Sport Cycle,Lun Mar Mié Jue Vie
+SA,08:00,Sport Funcional,Mar Jue
+SA,08:15,Sport Funcional,Lun Mié Vie
+SA,09:15,Hybrid Sport,Lun Mié
+SA,09:15,Sport Cycle,Sáb
+SA,09:30,Yoga,Mar Jue
+SA,10:15,Body Abs,Sáb
+SA,11:30,Pilates Mat,Mar Jue
+SA,11:30,Yoga,Sáb
+SA,12:15,Localizada,Lun Mié Vie
+SA,12:30,Yoga,Sáb
+SA,17:00,Yoga,Lun Mié
+SA,17:00,Ritmos Latinos,Mar Jue
+SA,18:00,Zumba,Lun Mié Vie
+SA,18:00,Flexibilidad y Fuerza,Mar Jue
+SA,19:00,Sport Cycle,Lun Mié
+SA,19:15,Sport Funcional,Lun Mar Mié Jue Vie
+SA,20:00,Sport Cycle,Lun Mar Mié Jue Vie
+SA,20:30,Body Abs,Lun Mié Vie
+MO,08:00,Localizada,Lun Mié Vie
+MO,08:00,Sport Functional,Mar Jue
+MO,09:00,Sport Cycle,Lun Mié Vie
+MO,09:00,Hatha Yoga,Mar Jue
+MO,09:00,We Ballet Fitness,Lun Mié Vie
+MO,09:00,Natación,Lun Mié
+MO,10:00,Aqua Gym,Lun Mié Vie
+MO,10:00,Movilidad y Stretching,Mar Jue
+MO,10:00,Yoga,Sáb
+MO,11:00,Stretching,Lun Mié Vie
+MO,11:00,Sport Cycle,Sáb
+MO,11:00,Sport Functional,Sáb
+MO,12:00,Salsa,Sáb
+MO,15:00,Aqua Gym,Mar Jue
+MO,15:00,Localizada,Mar Jue
+MO,15:00,LesMills Body Pump,Sáb
+MO,18:00,LesMills Body Pump,Lun Mié Vie
+MO,18:00,GAP,Mar Jue
+MO,19:00,Zumba,Lun Mié Vie
+MO,19:00,Sport Cycle,Mar Jue
+MO,19:00,Natación,Lun Mié
+MO,19:00,LesMills Power Jump,Mar Jue
+MO,19:00,Aqua Funcional,Jue
+MO,20:00,Sport Functional,Lun Mié Vie
+MO,20:00,Yoga,Mar Jue
+MO,20:00,Sport Cycle,Lun Mié
+MO,20:00,Natación,Mar Jue
+BR,07:00,Tuluka,Lun Mié Vie
+BR,08:00,Sport Cycle,Lun Mar Mié Jue Vie
+BR,08:00,Sport Functional,Mar Jue
+BR,08:30,Programa de Fuerza,Lun Mié Vie
+BR,09:00,Sport Functional,Lun Mié Vie
+BR,09:00,LesMills BodyCombat,Lun Mié Vie
+BR,09:00,LesMills BodyPump,Mar Jue
+BR,09:00,We Ballet Fitness,Mar Jue
+BR,10:00,LesMills BodyPump,Lun Vie
+BR,10:00,Power Local,Mié
+BR,10:00,Sport Functional,Lun Mié Vie
+BR,10:00,Sport Cycle,Sáb
+BR,10:00,Mix Dance,Sáb
+BR,11:00,Sport Cycle,Lun Mié Vie
+BR,11:00,Yoga,Mar Jue
+BR,11:00,Power Local,Sáb
+BR,11:00,Sport Functional,Sáb
+BR,12:00,Yoga Relax,Lun Mié Vie
+BR,12:00,Yoga,Sáb
+BR,13:30,Programa de Fuerza,Lun Mié Vie
+BR,14:00,Zumba,Lun Mar Mié Jue Vie
+BR,17:00,Tuluka,Lun Mar Mié Jue Vie
+BR,18:00,Cardio Evolution,Lun Mié Vie
+BR,18:00,LesMills BodyAttack,Lun Vie
+BR,18:00,HIIT,Mié
+BR,18:00,We Ballet Fitness,Lun Mié Vie
+BR,18:00,Sport Functional,Mar Jue
+BR,18:00,Salsa,Mar Jue
+BR,18:00,Power Local,Mar Jue
+BR,19:00,LesMills BodyPump,Lun Mié Vie
+BR,19:00,Yoga,Lun Mié Vie
+BR,19:00,Sport Cycle,Lun Mar Mié Jue Vie
+BR,19:00,Sport Functional,Lun Mar Mié Jue Vie
+BR,19:00,Mix Dance,Mar Jue
+BR,20:00,LesMills BodyCombat,Lun Mié Vie
+BR,20:00,Sport Cycle,Lun Mar Mié Jue Vie
+BR,20:00,Sport Functional,Lun Mar Mié Jue Vie
+BR,20:00,Stretching,Mar Jue
+BR,20:00,GAP,Mar Jue
+BR,21:00,Sport Functional,Lun Mié Vie
+BR,21:00,Tuluka,Mar Jue
+QU,08:00,Sport Functional,Lun Mié Vie
+QU,08:00,Localizada,Lun Mié Vie
+QU,08:00,Sport Cycle,Lun Mar Mié Jue Vie
+QU,08:00,Yoga,Mar Jue
+QU,08:00,Calistenia,Mar Jue
+QU,09:00,Stretching,Lun Mié Vie
+QU,09:00,GAP,Mar Jue
+QU,09:00,Sport Functional,Sáb
+QU,10:00,Yoga,Sáb
+QU,10:00,Sport Cycle,Sáb
+QU,10:00,Calistenia,Sáb
+QU,11:00,Sport Cycle,Sáb
+QU,11:00,Calistenia,Sáb
+QU,11:00,Zumba,Sáb
+QU,12:00,Power Local,Sáb
+QU,12:00,CrossFit,Sáb
+QU,13:00,Yoga Fusión,Lun Mié
+QU,13:00,Sport Functional,Mar Jue
+QU,17:00,Pilates Mat,Lun Mié Vie
+QU,18:00,Zumba,Lun Mié Vie
+QU,18:00,GAP,Mar Jue
+QU,18:00,Sport Functional,Lun Mié Vie
+QU,18:00,CrossFit,Mar Jue
+QU,19:00,Sport Cycle,Lun Mar Mié Jue Vie
+QU,19:00,Sport Functional,Lun Mié Vie
+QU,19:00,CrossFit,Mar Jue
+QU,19:00,Yoga,Lun Mié Vie
+QU,19:00,Aerobox,Mar Jue
+QU,20:00,We Ballet Fitness,Lun Mié Vie
+QU,20:00,Stretching,Mar Jue
+QU,20:00,Sport Cycle,Lun Mié Vie
+QU,20:00,CrossFit,Mar Jue
+VL,07:00,Cross Training,Lun Mié Vie
+VL,08:00,Sport Cycle,Lun Mié Vie
+VL,08:00,HIIT,Lun Mié Vie
+VL,08:00,Cycle HIIT,Mar Jue
+VL,09:00,Localizada,Lun Mié Vie
+VL,09:00,Fulltraining,Mar Jue
+VL,10:00,Stretching,Lun Mié Vie
+VL,10:00,Cycle Abs,Lun Mié Vie
+VL,10:00,Flow Yoga,Mar Jue
+VL,10:00,GAP,Mar Jue
+VL,11:00,Yoga Suave,Lun Mié Vie
+VL,16:00,Taller de Glúteos,Mar Vie
+VL,17:00,Zumba,Lun Mié Vie
+VL,18:00,HIIT,Lun Vie
+VL,18:00,Hyrox,Mié
+VL,18:00,Funcional Kids,Lun Mié
+VL,18:00,Iniciación a Gimnasia Artística,Vie
+VL,18:00,Power Local,Lun Mié Vie
+VL,18:00,Entrenamiento de Boxeo,Mar Jue
+VL,18:00,Yoga Intermedio,Mar Jue
+VL,18:00,Sport Cycle,Mar Jue
+VL,19:00,Sport Funcional,Lun Mar Jue Vie
+VL,19:00,Sport Cycle,Lun Mié Vie
+VL,19:00,HIIT,Mar Jue
+VL,19:00,Cross Training,Lun Mié Vie
+VL,19:00,Taller de Abs,Lun Mié Vie
+VL,19:30,Taller de Abs,Lun Mié Vie
+VL,20:00,Yoga Intermedio,Lun Vie
+VL,20:00,Sport Cycle,Lun Mar Mié Jue
+VL,20:00,Cross Training,Lun Mar Mié Jue
+VL,20:00,Aero Ritmos,Mar Jue
+VL,20:00,Bikram Yoga,Mié
+VL,20:00,Levantamiento Olímpico,Vie
+VL,09:00,Yoga Suave,Sáb
+VL,10:00,HIIT,Sáb
+VL,10:00,Power Step,Sáb
+VL,10:00,Sport Cycle,Sáb
+VL,11:00,Power Local,Sáb
+VL,12:00,Sport Cycle,Sáb
+VL,12:00,Cross Training,Sáb
+VL,14:00,Ritmos Latinos,Sáb
+VL,17:00,Bikram Yoga,Sáb

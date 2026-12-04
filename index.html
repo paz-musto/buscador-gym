@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#232323">
+<title>Mis clases</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=League+Spartan:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z" fill="currentColor"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" fill="currentColor"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2" fill="currentColor"/><path d="M4 21c.8-4.4 4-6.6 8-6.6s7.2 2.2 8 6.6z" fill="currentColor"/></symbol>
+ <symbol id="i-route" viewBox="0 0 24 24"><path d="M5 19L19 5M19 5h-8M19 5v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<section class="view" id="v-clases">
+ <div class="top">
+  <div><p class="hi">Hola, Paz</p><h1>¿Qué <em>clase</em> buscás hoy?</h1></div>
+  <button class="from" id="fromBtn"><svg><use href="#i-pin"/></svg><span id="fromTxt"></span></button>
+ </div>
+ <div class="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Yoga, funcional, pilates…" autocomplete="off" aria-label="Buscar disciplina"></div>
+ <div id="sedeBar"></div>
+ <div class="hs" id="fam" role="group" aria-label="Disciplinas"></div>
+ <div class="lbl">Día <small id="weekTxt"></small></div>
+ <div class="days" id="days"></div>
+ <div class="lbl">Horario</div>
+ <div class="slots" id="slots"></div>
+ <div id="next"></div>
+ <div class="lbl" style="margin-top:22px">Clases <small id="count"></small></div>
+ <div class="list" id="list"></div>
+</section>
+
+<section class="view" id="v-sedes" hidden>
+ <p class="hi">5 sedes cargadas</p><h1>Sedes</h1>
+ <div id="sedes"></div>
+</section>
+
+<section class="view" id="v-favs" hidden>
+ <p class="hi">Las clases que marcaste</p><h1>Favoritas</h1>
+ <div class="list" id="favs"></div>
+</section>
+
+<section class="view" id="v-perfil" hidden>
+ <p class="hi">Para calcular el viaje</p><h1>Mi perfil</h1>
+ <div class="panel"><h3>Salgo desde</h3><div class="opt" id="origins"></div>
+  <input id="custom" placeholder="Pegá el link de Google Maps de tu casa" hidden>
+  <p class="hint" id="ohint"></p></div>
+ <div class="panel"><h3>Voy en</h3><div class="opt" id="modes"></div></div>
+ <div class="panel"><h3>Ordenar las clases por</h3><div class="opt" id="sorts"></div></div>
+</section>
+
+<nav><div class="bar" role="tablist">
+ <button role="tab" data-v="clases" aria-selected="true"><svg><use href="#i-home"/></svg>Clases</button>
+ <button role="tab" data-v="sedes" aria-selected="false"><svg><use href="#i-pin"/></svg>Sedes</button>
+ <button role="tab" data-v="favs" aria-selected="false"><svg><use href="#i-star"/></svg>Favoritas</button>
+ <button role="tab" data-v="perfil" aria-selected="false"><svg><use href="#i-user"/></svg>Perfil</button>
+</div></nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
