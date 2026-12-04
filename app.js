@@ -25,8 +25,7 @@ const FAM=[
  ["fuerza","Fuerza",/localizada|power local|gap|fuerza|abs|flexibilidad|calistenia|pump|glúteos|levantamiento/i],
  ["baile","Baile",/salsa|mix dance|ritmos|ballet|aerobox|step/i],
  ["calma","Pilates y stretching",/pilates|stretching|movilidad|flexibilidad/i],
- ["agua","Pileta",/natación|aqua/i],
- ["kids","Chicos",/kids/i]];
+ ["agua","Pileta",/natación|aqua/i]];
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const hidden=n=>{const k=norm(n).replace(/\s+/g,"");return EXCLUDE.some(e=>e.endsWith("*")?k.startsWith(e.slice(0,-1)):k===e)};
 const DAYMAP={lun:1,mar:2,mie:3,jue:4,vie:5,sab:6};
